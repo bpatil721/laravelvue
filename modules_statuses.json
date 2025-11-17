@@ -1,0 +1,11 @@
+{
+    "Frontend": true,
+    "Admin": true,
+    "Backend": true,
+    "Banner": true,
+    "Category": true,
+    "Product": true,
+    "Price": true,
+    "Cart": true,
+    "Wishlist": true
+}
